@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Anniversary Jii ❤️</title>
+<style>
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:Georgia, "Times New Roman", serif;
+    background:linear-gradient(135deg,#fff5f7,#f8f0ff,#fff9ed);
+    color:#5a4350;
+    overflow-x:hidden;
+  }
+  .floating{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+  .floating span{
+    position:absolute;
+    bottom:-40px;
+    font-size:24px;
+    animation:float 8s linear infinite;
+    opacity:.65;
+  }
+  .floating span:nth-child(1){left:8%;animation-delay:0s}
+  .floating span:nth-child(2){left:25%;animation-delay:2s}
+  .floating span:nth-child(3){left:45%;animation-delay:4s}
+  .floating span:nth-child(4){left:68%;animation-delay:1s}
+  .floating span:nth-child(5){left:88%;animation-delay:3s}
+  @keyframes float{
+    0%{transform:translateY(0) rotate(0);opacity:0}
+    15%{opacity:.7}
+    100%{transform:translateY(-110vh) rotate(360deg);opacity:0}
+  }
+  section{position:relative;z-index:1;max-width:900px;margin:auto;padding:70px 20px}
+  .hero{text-align:center;min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+  .tiny{letter-spacing:4px;text-transform:uppercase;font-size:12px;color:#b77b91}
+  h1{font-size:clamp(42px,10vw,78px);margin:15px 0 8px;color:#8c526c}
+  h2{font-size:34px;color:#8c526c;margin-top:0}
+  p{font-family:Arial,sans-serif;line-height:1.8;font-size:17px}
+  .subtitle{font-size:19px;color:#876a78}
+  .btn{
+    display:inline-block;margin:22px 8px 0;padding:14px 24px;border-radius:30px;
+    background:#d99aaa;color:white;text-decoration:none;font-family:Arial,sans-serif;
+    border:none;cursor:pointer;box-shadow:0 8px 20px #c98b9b44;
+    transition:.25s
+  }
+  .btn:hover{transform:translateY(-3px);background:#c98295}
+  .card{
+    background:#ffffffb8;backdrop-filter:blur(10px);border:1px solid #ffffff;
+    border-radius:28px;padding:30px;box-shadow:0 15px 45px #9c718022;
+  }
+  .message{text-align:center}
+  .message p{font-size:18px}
+  .quiz .question{margin:20px 0;padding:20px;border-radius:20px;background:#fff8fa}
+  .answers{display:flex;flex-wrap:wrap;gap:10px}
+  .answer{
+    border:1px solid #e8b9c5;background:white;color:#765565;padding:11px 16px;
+    border-radius:22px;cursor:pointer;font-family:Arial,sans-serif
+  }
+  .answer:hover{background:#fff0f4}
+  .result{margin-top:18px;text-align:center;font-weight:bold;color:#9b5e75}
+  .photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .photo{
+    min-height:220px;border-radius:24px;border:2px dashed #deb1bf;
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    padding:20px;background:#fff8fa;font-family:Arial,sans-serif;color:#a06f80
+  }
+  .photo img{width:100%;height:100%;object-fit:cover;border-radius:20px}
+  .heart-area{text-align:center}
+  #heart{
+    font-size:90px;border:0;background:none;cursor:pointer;
+    filter:drop-shadow(0 10px 12px #b66b7b33);transition:.15s
+  }
+  #heart:active{transform:scale(1.3)}
+  #count{font-family:Arial,sans-serif;font-size:18px}
+  .ending{text-align:center;min-height:80vh;display:flex;align-items:center;justify-content:center}
+  .secret{display:none;margin-top:20px}
+  .show{display:block;animation:pop .6s ease}
+  @keyframes pop{0%{transform:scale(.7);opacity:0}100%{transform:scale(1);opacity:1}}
+  .footer{text-align:center;font-family:Arial,sans-serif;font-size:13px;color:#a68794;padding-bottom:35px}
+</style>
+</head>
+<body>
+<div class="floating">
+  <span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span>
+</div>
+
+<section class="hero">
+  <div class="tiny">a little website made with love</div>
+  <h1>Happy Anniversary Jii ❤️</h1>
+  <p class="subtitle">For Muthaleef &nbsp;•&nbsp; A tiny corner for a very special memory</p>
+  <a class="btn" href="#message">Open Your Surprise ✨</a>
+</section>
+
+<section id="message">
+  <div class="card message">
+    <div class="tiny">my message to you</div>
+    <h2>Happy Anniversary Nanna! ❤️‍🩹</h2>
+    <p>
+      Every single day with you is my favorite, but today is one extra special day. ✨
+      You’re my whole heart 🫀, my safest home, and my favorite person forever. 🫂
+    </p>
+    <p>
+      I love you more than words could ever say! ♾️💗
+    </p>
+  </div>
+</section>
+
+<section class="quiz">
+  <div class="card">
+    <div class="tiny">do you remember?</div>
+    <h2>Our little quiz 💭</h2>
+
+    <div class="question">
+      <p><b>1. What is my favorite thing about us?</b></p>
+      <div class="answers">
+        <button class="answer" onclick="answer(this,true)">Our memories 💗</button>
+        <button class="answer" onclick="answer(this,false)">Arguing 😂</button>
+        <button class="answer" onclick="answer(this,false)">Being bored 😭</button>
+      </div>
+    </div>
+
+    <div class="question">
+      <p><b>2. What do I call you most lovingly?</b></p>
+      <div class="answers">
+        <button class="answer" onclick="answer(this,true)">Jii / Nanna ❤️</button>
+        <button class="answer" onclick="answer(this,false)">Mr. Serious 😭</button>
+        <button class="answer" onclick="answer(this,false)">Boss 😂</button>
+      </div>
+    </div>
+
+    <div class="question">
+      <p><b>3. What do I want more of?</b></p>
+      <div class="answers">
+        <button class="answer" onclick="answer(this,true)">More memories together ✨</button>
+        <button class="answer" onclick="answer(this,false)">More homework 📚</button>
+        <button class="answer" onclick="answer(this,false)">More alarms ⏰</button>
+      </div>
+    </div>
+
+    <div id="quizResult" class="result"></div>
+  </div>
+</section>
+
+<section>
+  <div class="card heart-area">
+    <div class="tiny">click the heart</div>
+    <h2>Send a little love 💕</h2>
+    <button id="heart" onclick="love()">❤️</button>
+    <div id="count">Love sent: 0 times</div>
+    <p>Keep tapping it… the heart gets happier. 🥹</p>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <div class="tiny">our memories</div>
+    <h2>Photo Corner 📸</h2>
+    <p>Add your favorite pictures here later. You can replace each box with an image.</p>
+    <div class="photos">
+      <div class="photo">📷<br><br>Our first favorite photo</div>
+      <div class="photo">🌷<br><br>A beautiful memory</div>
+      <div class="photo">✨<br><br>One more moment</div>
+    </div>
+  </div>
+</section>
+
+<section class="ending">
+  <div class="card">
+    <div class="tiny">one last thing…</div>
+    <h2>Will you keep making memories with me? 🥹💗</h2>
+    <button class="btn" onclick="reveal()">YES, ALWAYS ♾️</button>
+    <div id="secret" class="secret">
+      <p><b>Then this little website has one final message…</b></p>
+      <p>Thank you for being part of so many beautiful memories. ❤️</p>
+      <p>Happy Anniversary! ✨🫂</p>
+      <div style="font-size:45px">💗 💕 💗</div>
+    </div>
+  </div>
+</section>
+
+<div class="footer">Made specially for your anniversary ✨</div>
+
+<script>
+let loveCount=0;
+let correct=0;
+let answered=0;
+
+function love(){
+  loveCount++;
+  document.getElementById("count").textContent =
+    "Love sent: " + loveCount + (loveCount===1 ? " time" : " times");
+  const h=document.getElementById("heart");
+  h.style.transform="scale(1.3)";
+  setTimeout(()=>h.style.transform="",150);
+}
+
+function answer(button,isCorrect){
+  if(button.parentElement.dataset.done==="yes") return;
+  button.parentElement.dataset.done="yes";
+  answered++;
+  if(isCorrect){
+    correct++;
+    button.style.fontWeight="bold";
+  }
+  document.getElementById("quizResult").textContent =
+    answered===3 ? "You got " + correct + "/3! 💗 " +
+    (correct===3 ? "Okayyy, you really remember! 🥹✨" : "Still cute though! 🫂") :
+    "Nice! Keep going… 💭";
+}
+
+function reveal(){
+  document.getElementById("secret").classList.add("show");
+  for(let i=0;i<12;i++){
+    const s=document.createElement("span");
+    s.textContent=["💗","💕","✨","❤️"][i%4];
+    s.style.position="fixed";
+    s.style.left=(10+Math.random()*80)+"vw";
+    s.style.top=(45+Math.random()*20)+"vh";
+    s.style.fontSize=(20+Math.random()*25)+"px";
+    s.style.zIndex=99;
+    document.body.appendChild(s);
+    s.animate(
+      [{transform:"translateY(0) scale(.5)",opacity:0},
+       {transform:"translateY(-180px) scale(1.2)",opacity:1},
+       {transform:"translateY(-350px) scale(.8)",opacity:0}],
+      {duration:1800,fill:"forwards"}
+    );
+    setTimeout(()=>s.remove(),1800);
+  }
+}
+</script>
+</body>
+</html>
